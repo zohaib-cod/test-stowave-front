@@ -3,7 +3,6 @@ import AdminProtectedRoute from "@/app/components/AdminProtectedRoute";
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import { saveAs } from "file-saver";
-import ExcelJS from "exceljs";
 import { FiDownload } from "react-icons/fi"; // React icon import
 import { BiRefresh } from "react-icons/bi";
 
